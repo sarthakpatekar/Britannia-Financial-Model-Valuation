@@ -1,4 +1,4 @@
-:::writing{variant="document" id="82531"}
+
 # Britannia Industries Ltd. – Financial Modelling & Valuation
 
 ## Project Overview
@@ -22,4 +22,4 @@ A financial modelling and valuation project on Britannia Industries Ltd. using M
 
 ## Disclaimer
 This is an independent educational project. Forecasts and valuation assumptions are my own estimates and do not represent investment advice or a recommendation to buy or sell shares.
-:::
+
